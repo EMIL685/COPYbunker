@@ -1,0 +1,2 @@
+# COPYbunker
+COPY avatar
